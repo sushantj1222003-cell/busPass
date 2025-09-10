@@ -1,0 +1,91 @@
+
+.top {
+  width: 100%;
+  height: auto;
+  background: #3077db;
+  padding: 15px;
+  font-family: "Times New Roman", Times, serif;
+}
+.bell {
+  width: 8%;
+  font-weight: 800;
+}
+.bus-pass-card {
+  margin-left: -100px;
+}
+.nav {
+  color: white;
+  font-size: large;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: rgb(101, 22, 198);
+}
+.route_data {
+  font-size: medium;
+  font-weight: 500;
+  color: white;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  margin: 17px;
+  margin-bottom: 0px;
+  background-image: linear-gradient(to right, #3077db, rgb(101, 22, 198));
+  border-radius: 10px;
+}
+.route_data .icon2 {
+  width: 25px;
+}
+.main_data {
+  display: flex;
+  flex-direction: column;
+  margin: 10px 17px;
+}
+.main_data .p1 {
+  padding-top: 10px;
+  text-align: center;
+  font-weight: 600;
+}
+.dotted {
+  color: rgb(218, 217, 217);
+}
+.aaa {
+  background-color: white;
+  border-radius: 70px 0 0 0;
+  box-shadow: 1px 1px 1px 1px rgb(211, 211, 211);
+  position: relative;
+  z-index: 1;
+  
+}
+.data {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.data div p {
+  font-weight: lighter;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 10px;
+  color: rgb(45, 45, 45);
+}
+.titles {
+  color: gray;
+}
+/* .aaa::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 60px;
+  height: 60px;
+  background: rgb(45, 240, 45);
+  
+} */
+.greenPng{
+  width: 50px;
+  position: absolute;
+  top:-10;
+}

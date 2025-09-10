@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Bus Pass</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for the 'Inter' and 'Tinos' font families -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="/index.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tinos:wght@700&display=swap"
+        rel="stylesheet">
+    
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
+    <style>
+        /* Applying the Inter font to the body */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* This custom style creates the green curved accent at the top of the card. */
+        .bus-pass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 24px;
+            /* Aligns with the card's horizontal padding (p-6) */
+            width: 80px;
+            height: 4px;
+            background-color: #52D172;
+            /* Vibrant green from photo */
+            border-bottom-left-radius: 8px;
+            border-bottom-right-radius: 8px;
+        }
+
+        /* Using a more specific serif font for the TCS logo */
+        .tcs-logo-text {
+            font-family: 'Tinos', serif;
+        }
+   
+    </style>
+</head>
+
+<body class="bg-gray-200 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Main container mimicking the phone screen -->
+    <div class="w-full max-w-sm mx-auto bg-white shadow-2xl rounded-[2.5rem] overflow-hidden border-8 border-black">
+        <div class="top"></div>
+        <div class="nav">
+            <span class="material-symbols-outlined">
+                menu
+            </span>
+            <p class="bus-pass-card">Digital Bus Pass</p>
+            <img src="/bell2.png" alt="" class="bell">
+        </div>
+        <div class="route_data">
+            <p>Jyoti Restaurant Kondhwa</p>
+            <img src="/switch2.png" alt="" class="icon2">
+            <p>SP Pune</p>
+            <p>Office In - 12:00</p>
+        </div>
+        <div class="main_data aaa">
+           <img src="/greenPng-2.png" alt="" class="greenPng">
+            <p class="p1">Confirmed Bus Pass</p>
+            <div class="dotted" style="margin-left: 15px;"> ------------------------------------------</div>
+            <div class="main_data ">
+                <div class="data">
+                    <div>
+                        <span style="margin-bottom: 20px;" class="titles">
+                            Name
+                        </span>
+                        <p>SUSHANT JADHAV</p>
+                    </div>
+                    <div>
+                        <span class="titles">
+                            Employee ID
+                        </span>
+                        <p style="margin-left:35px ;">
+                            2887939
+                        </p>
+                    </div>
+                </div>
+                <div class="data">
+                    <div>
+                        <span class="titles">
+                            Bus Stop Name
+                        </span>
+                        <p>Ambegaon Abhinav colla ..</p>
+                    </div>
+                    <div>
+                        <span class="titles">
+                            Route Type
+                        </span>
+                        <p style="margin-left:43px ;">
+                            Drop
+                        </p>
+                    </div>
+                </div>
+                <div class="data">
+                    <div>
+                        <span class="titles">
+                            Start Date
+                        </span>
+                        <p>5th Sept, 2025</p>
+                    </div>
+                    <div>
+                        <span class="titles" style="margin-left:43px ;">
+                           End Date
+                        </span>
+                        <p>
+                            30th Sept, 2025
+                        </p>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top:15px; color:rgb(117, 117, 117)">Route : Out Jyoti Restaurant</div>
+            </div>
+        </div>
+        <button style="text-align: center; width: 91%; background-color:rgb(101, 22, 198);color:white ; font-size: small; font-weight: 500; padding: 8px 0; margin:5px 17px 5px 17px;">View QR</button>
+        <div style="display: flex; align-items: center; justify-content: center; margin-top:60px ; margin-bottom:20px ;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/TCS_Logo_%28cropped%29.jpg/1280px-TCS_Logo_%28cropped%29.jpg"
+                style="width: 180px; height: 40px;" alt="">
+        </div>
+    </div>
+
+</body>
+
+</html>
